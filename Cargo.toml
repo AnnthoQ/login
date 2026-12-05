@@ -1,0 +1,15 @@
+[package]
+name = "ath_signal"
+version = "0.3.0"
+edition = "2021"
+
+[dependencies]
+minifb = "0.27"
+font8x8 = "0.3"
+# winhttp: HTTPS hacia Supabase con el cliente que ya trae Windows
+winapi = { version = "0.3", features = ["winuser", "wingdi", "windef", "winhttp", "errhandlingapi", "winbase", "wincon"] }
+serde_json = "1"
+qrcode = { version = "0.14", default-features = false }
+
+[profile.release]
+opt-level = 3
